@@ -1,0 +1,17 @@
+{
+  "client_id": "https://raw.githubusercontent.com/DylanBettermannDD/cimd-test/main/oauth/bitrise-cli.json",
+  "client_name": "DoorDash agentskills Bitrise CLI",
+  "client_uri": "https://github.com/DylanBettermannDD/cimd-test",
+  "redirect_uris": [
+    "http://localhost:51900/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "offline_access"
+}
